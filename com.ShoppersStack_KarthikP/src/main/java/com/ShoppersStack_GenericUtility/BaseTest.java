@@ -61,13 +61,13 @@ public class BaseTest {
 		System.out.println("----BC-----Browser launched---");
 
 		// below 2 lines is to get browsername and url from property file
-		String browser = fileutility.readDataFromPropertyFile("browserName");
-		String url = fileutility.readDataFromPropertyFile("url");
+		//String browser = fileutility.readDataFromPropertyFile("browserName");
+		//String url = fileutility.readDataFromPropertyFile("url");
 
 		// below 2 line is to get browsername and url from command line
 
-	  //   String browser = System.getProperty("browserName");
-	   //	 String url = System.getProperty("url");
+	     String browser = System.getProperty("browserName");
+	   	 String url = System.getProperty("url");
 
 		if (browser.equalsIgnoreCase("Chrome")) {
 			driver = new ChromeDriver();
